@@ -1,0 +1,90 @@
+<!-- Main Portfolio Layout -->
+<div class="portfolio-container" [class.light-mode]="!isDarkMode()">
+  
+  <!-- Shared Header Component -->
+  <app-header [isDarkMode]="isDarkMode()" (toggleTheme)="toggleTheme()"></app-header>
+
+  <!-- Router Outlet for Dynamic Page Components -->
+  <main class="main-content">
+    <router-outlet (activate)="onComponentActivate($event)"></router-outlet>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-container">
+      <p class="copyright-text">© 2025 Poorna Sai Ramisetti. All rights reserved.</p>
+      <div class="footer-tags">
+        <span>Angular</span> • <span>.NET</span> • <span>PostgreSQL</span> • <span>Azure</span> • <span>Build</span> • <span>Learn</span> • <span>Grow</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- RESUME PREVIEW MODAL -->
+  @if (isResumeModalOpen()) {
+    <div class="modal-backdrop fade-in" (click)="closeResumeModal()">
+      <div class="modal-dialog resume-modal" (click)="$event.stopPropagation()">
+        <div class="modal-header">
+          <h3 class="modal-title">📄 Poorna Sai Ramisetti - Resume</h3>
+          <button class="modal-close-btn" (click)="closeResumeModal()">&times;</button>
+        </div>
+
+        <div class="modal-body resume-body">
+          <div class="resume-header-summary">
+            <h2>Poorna Sai Ramisetti</h2>
+            <p class="resume-subtitle">Senior Software Engineer | Angular & .NET Full-Stack Developer</p>
+            <p class="resume-meta">📍 Hyderabad, India | ✉️ poornasairamisetti@gmail.com | 💼 4+ Years Experience</p>
+          </div>
+
+          <hr class="modal-divider" />
+
+          <div class="resume-section-block">
+            <h4>Professional Summary</h4>
+            <p>Results-driven Senior Software Engineer with over 4 years of hands-on experience designing, developing, and deploying scalable web applications using Angular 18+, C# .NET Core, RESTful APIs, and Relational Databases (PostgreSQL, SQL Server). Adept at client requirement flow design, enterprise HR system development, and agile CI/CD automation.</p>
+          </div>
+
+          <div class="resume-section-block">
+            <h4>Core Technical Competencies</h4>
+            <ul class="resume-skills-grid">
+              <li><strong>Frontend:</strong> Angular, TypeScript, JavaScript, HTML5, CSS3, PrimeNG, ng-bootstrap, RxJS, Storyblok</li>
+              <li><strong>Backend:</strong> C#, .NET Core, ASP.NET Core, REST APIs, Owin</li>
+              <li><strong>Databases:</strong> PostgreSQL, MySQL, SQL Server</li>
+              <li><strong>DevOps & Tools:</strong> Git, GitHub, Postman, Azure, CI/CD, Jira, Agile</li>
+            </ul>
+          </div>
+
+          <div class="resume-section-block">
+            <h4>Work Experience</h4>
+            <div class="resume-exp-item">
+              <div class="exp-title-row">
+                <strong>Senior Software Engineer — SNAD Developers</strong>
+                <span>Apr 2026 – Present</span>
+              </div>
+              <ul>
+                <li>Led architecture design for enterprise HR platforms with role-based access control.</li>
+                <li>Boosted database query & API performance by 35%.</li>
+              </ul>
+            </div>
+            <div class="resume-exp-item">
+              <div class="exp-title-row">
+                <strong>Software Engineer — SNAD Developers</strong>
+                <span>Aug 2025 – Apr 2026</span>
+              </div>
+              <ul>
+                <li>Developed modular Angular UI components integrated with Storyblok CMS & PrimeNG.</li>
+                <li>Built RESTful microservices with OAuth2 JWT security.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="modal-footer">
+          <button class="btn btn-secondary" (click)="closeResumeModal()">Close</button>
+          <a class="btn btn-primary" href="assets/rightlyhr_dashboard.jpg" download="Poorna_Sai_Ramisetti_Resume.pdf">
+            Download PDF Resume
+          </a>
+        </div>
+      </div>
+    </div>
+  }
+
+</div>

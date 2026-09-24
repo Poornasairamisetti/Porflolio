@@ -1,0 +1,45 @@
+<section id="skills" class="section-padding">
+  <div class="section-header">
+    <div class="section-icon">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="12" cy="12" r="3"></circle>
+        <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+      </svg>
+    </div>
+    <h2 class="section-title">Technical Skills</h2>
+  </div>
+
+  <!-- Skill Category Filter Tabs -->
+  <div class="skills-filter-bar">
+    <button class="filter-chip" [class.active]="activeSkillCategory() === 'all'" (click)="filterSkills('all')">All</button>
+    <button class="filter-chip" [class.active]="activeSkillCategory() === 'frontend'" (click)="filterSkills('frontend')">Frontend</button>
+    <button class="filter-chip" [class.active]="activeSkillCategory() === 'backend'" (click)="filterSkills('backend')">Backend</button>
+    <button class="filter-chip" [class.active]="activeSkillCategory() === 'database'" (click)="filterSkills('database')">Database</button>
+    <button class="filter-chip" [class.active]="activeSkillCategory() === 'devops'" (click)="filterSkills('devops')">Tools & DevOps</button>
+    <button class="filter-chip" [class.active]="activeSkillCategory() === 'other'" (click)="filterSkills('other')">Other</button>
+  </div>
+
+  <!-- Skills Cards Grid -->
+  <div class="skills-grid">
+    @for (category of getFilteredSkillCategories(); track category.id) {
+      <div class="skill-group-card">
+        <div class="skill-card-header">
+          <div class="skill-badge {{ category.iconBgClass }}">
+            {{ category.icon }}
+          </div>
+          <h3 class="skill-group-name">{{ category.name }}</h3>
+        </div>
+        
+        <p class="skill-tag-list">
+          {{ category.skills.join(', ') }}
+        </p>
+
+        <div class="skill-chips-container">
+          @for (skill of category.skills; track skill) {
+            <span class="skill-pill">{{ skill }}</span>
+          }
+        </div>
+      </div>
+    }
+  </div>
+</section>

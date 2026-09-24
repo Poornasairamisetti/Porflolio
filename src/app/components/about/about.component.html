@@ -1,0 +1,58 @@
+<section id="about" class="section-padding">
+  <div class="section-header">
+    <div class="section-icon">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+        <circle cx="12" cy="7" r="4"></circle>
+      </svg>
+    </div>
+    <h2 class="section-title">About Me</h2>
+  </div>
+
+  <div class="about-grid">
+    <!-- Left: Bio & Stat Cards -->
+    <div class="about-bio-side">
+      <p class="about-paragraph">
+        I am a Senior Software Engineer with 4+ years of experience in developing and maintaining web applications using Angular and .NET. I enjoy solving real-world problems, working with cross-functional teams, and building products that make a difference.
+      </p>
+
+      <div class="stats-row">
+        <div class="stat-card">
+          <div class="stat-icon">🏆</div>
+          <div class="stat-content">
+            <h4 class="stat-number">4+ Years</h4>
+            <p class="stat-label">of Experience</p>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-icon">📍</div>
+          <div class="stat-content">
+            <h4 class="stat-number">Hyderabad</h4>
+            <p class="stat-label">(Open to Relocation)</p>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-icon">🕒</div>
+          <div class="stat-content">
+            <h4 class="stat-number">24/7</h4>
+            <p class="stat-label">Rotational Shifts</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right: Checklist of Capabilities -->
+    <div class="about-checklist-side">
+      <div class="checklist-card">
+        @for (item of checklistItems; track item) {
+          <div class="check-item">
+            <span class="check-mark">✓</span>
+            <span class="check-text">{{ item }}</span>
+          </div>
+        }
+      </div>
+    </div>
+  </div>
+</section>

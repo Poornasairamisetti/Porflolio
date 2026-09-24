@@ -1,0 +1,102 @@
+<section id="projects" class="section-padding">
+  <div class="section-header">
+    <div class="section-icon">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+        <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+      </svg>
+    </div>
+    <h2 class="section-title">Featured Projects</h2>
+  </div>
+
+  <!-- Main Featured Project Card (RightlyHR) -->
+  <div class="project-showcase-card">
+    <div class="project-content-left">
+      <div class="project-branding">
+        <div class="project-logo-badge">R</div>
+        <div>
+          <h3 class="project-title">RightlyHR</h3>
+          <p class="project-subtitle">HR Management Platform</p>
+        </div>
+      </div>
+
+      <p class="project-description">
+        Developed a comprehensive HR platform to manage employee lifecycle, support workflows and policy management with role-based access and API integrations.
+      </p>
+
+      <button class="btn btn-outline" (click)="openProjectModal()">
+        View Project Details
+        <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="5" y1="12" x2="19" y2="12"></line>
+          <polyline points="12 5 19 12 12 19"></polyline>
+        </svg>
+      </button>
+    </div>
+
+    <div class="project-content-center">
+      <h4 class="key-features-title">Key Features</h4>
+      <ul class="feature-checklist">
+        @for (feature of features; track feature) {
+          <li><span class="check-icon">✓</span> {{ feature }}</li>
+        }
+      </ul>
+    </div>
+
+    <!-- Project Visual Mockup Showcase -->
+    <div class="project-mockup-right" (click)="openProjectModal()" title="Click to view full preview">
+      <div class="laptop-dashboard-preview">
+        <img src="assets/rightlyhr_dashboard.jpg" alt="RightlyHR Dashboard Interface" class="mockup-img-laptop" />
+      </div>
+      <div class="mobile-dashboard-preview">
+        <img src="assets/rightlyhr_mobile.jpg" alt="RightlyHR Mobile App" class="mockup-img-mobile" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECT DETAILS MODAL -->
+@if (isProjectModalOpen()) {
+  <div class="modal-backdrop fade-in" (click)="closeProjectModal()">
+    <div class="modal-dialog project-modal" (click)="$event.stopPropagation()">
+      <div class="modal-header">
+        <h3 class="modal-title">🚀 RightlyHR - Project Case Study</h3>
+        <button class="modal-close-btn" (click)="closeProjectModal()">&times;</button>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-project-hero">
+          <img src="assets/rightlyhr_dashboard.jpg" alt="RightlyHR Full Dashboard" class="modal-project-img" />
+        </div>
+
+        <h4 class="modal-subtitle">Overview</h4>
+        <p class="modal-desc-text">
+          RightlyHR is an enterprise-grade HR Management System engineered to simplify and streamline core HR operations for growing businesses. Built with Angular on the frontend and .NET Core REST microservices on the backend, it serves thousands of daily active users with real-time employee tracking, attendance logging, leave approvals, and role-based permissions.
+        </p>
+
+        <h4 class="modal-subtitle">Core Architectural Modules</h4>
+        <div class="modules-grid">
+          <div class="module-box">
+            <h5>👥 Employee Lifecycle</h5>
+            <p>Automated onboarding, contract updates, department transfers, and offboarding workflows.</p>
+          </div>
+          <div class="module-box">
+            <h5>📅 Attendance & Leave</h5>
+            <p>Real-time clock-in tracking, leave balance accrual, multi-level manager approval hierarchy.</p>
+          </div>
+          <div class="module-box">
+            <h5>🔒 Role-Based Access (RBAC)</h5>
+            <p>Strict data segregation based on employee roles, department scopes, and JWT authorization.</p>
+          </div>
+          <div class="module-box">
+            <h5>📊 Analytics & Reports</h5>
+            <p>Interactive dashboard metrics, PDF/Excel attendance exports, and audit trail logs.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button class="btn btn-primary" (click)="closeProjectModal()">Close Case Study</button>
+      </div>
+    </div>
+  </div>
+}

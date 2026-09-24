@@ -1,0 +1,106 @@
+<section id="contact" class="section-padding">
+  <div class="section-header">
+    <div class="section-icon">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+        <polyline points="22,6 12,13 2,6"></polyline>
+      </svg>
+    </div>
+    <h2 class="section-title">Get In Touch</h2>
+  </div>
+
+  <p class="contact-subtitle">
+    I'm open to new opportunities and collaborations. Feel free to reach out!
+  </p>
+
+  <div class="contact-container">
+    <!-- Contact Info Links -->
+    <div class="contact-info-list">
+      <div class="contact-info-item" (click)="copyEmail()" title="Click to copy email">
+        <div class="info-icon">✉️</div>
+        <div class="info-details">
+          <span class="info-label">Email</span>
+          <span class="info-val">poornasairamisetti@gmail.com</span>
+          @if (emailCopied()) {
+            <span class="copied-badge">Copied to clipboard!</span>
+          }
+        </div>
+      </div>
+
+      <div class="contact-info-item">
+        <div class="info-icon">📍</div>
+        <div class="info-details">
+          <span class="info-label">Location</span>
+          <span class="info-val">Hyderabad, India</span>
+        </div>
+      </div>
+
+      <a href="https://linkedin.com/in/poorna-sai-ramisetti" target="_blank" class="contact-info-item">
+        <div class="info-icon">🔗</div>
+        <div class="info-details">
+          <span class="info-label">LinkedIn</span>
+          <span class="info-val">linkedin.com/in/poorna-sai-ramisetti</span>
+        </div>
+      </a>
+
+      <a href="https://github.com/poorna-sai" target="_blank" class="contact-info-item">
+        <div class="info-icon">🐙</div>
+        <div class="info-details">
+          <span class="info-label">GitHub</span>
+          <span class="info-val">github.com/poorna-sai</span>
+        </div>
+      </a>
+
+      <!-- Download Resume Button in Contact -->
+      <div class="contact-resume-btn-wrapper">
+        <button class="btn btn-primary btn-full-width" (click)="openResumeModal()">
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          Download Resume
+        </button>
+      </div>
+    </div>
+
+    <!-- Contact Form -->
+    <div class="contact-form-card">
+      <form (submit)="submitContactForm(); $event.preventDefault()">
+        <div class="form-group">
+          <label class="form-label">Your Name</label>
+          <input type="text" [(ngModel)]="contactForm.name" name="name" class="form-input" placeholder="Enter your name" required />
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Your Email</label>
+          <input type="email" [(ngModel)]="contactForm.email" name="email" class="form-input" placeholder="name@example.com" required />
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Subject</label>
+          <input type="text" [(ngModel)]="contactForm.subject" name="subject" class="form-input" placeholder="Opportunity / Collaboration query" />
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Message</label>
+          <textarea [(ngModel)]="contactForm.message" name="message" class="form-textarea" rows="4" placeholder="Write your message here..." required></textarea>
+        </div>
+
+        @if (formSubmitted()) {
+          <div class="form-success-alert">
+            ✨ Thank you! Your message has been sent successfully. Poorna Sai will respond shortly!
+          </div>
+        }
+
+        <button type="submit" class="btn btn-primary btn-full-width" [disabled]="formLoading()">
+          @if (formLoading()) {
+            <span>Sending...</span>
+          } @else {
+            <span>Send Message</span>
+          }
+        </button>
+      </form>
+    </div>
+  </div>
+</section>
