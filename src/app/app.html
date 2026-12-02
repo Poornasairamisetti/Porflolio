@@ -9,17 +9,7 @@
     <router-outlet (activate)="onComponentActivate($event)"></router-outlet>
   </main>
 
-  <!-- FOOTER -->
-  <footer class="footer">
-    <div class="footer-container">
-      <div>
-      <p class="copyright-text">© 2026 Ramisetti Poorna Sai. All rights reserved.</p>
-      </div>
-      <div class="footer-tags">
-        <span>Angular</span> • <span>.NET Core</span> • <span>PostgreSQL</span> • <span>MySQL</span> • <span>CI/CD</span> • <span>Build</span> • <span>Learn</span>
-      </div>
-    </div>
-  </footer>
+  <app-footer></app-footer>
 
   <!-- RESUME PREVIEW MODAL -->
   @if (isResumeModalOpen()) {

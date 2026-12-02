@@ -1,6 +1,7 @@
 /* Main Layout Container */
 .portfolio-container {
   min-height: 100vh;
+  padding-bottom: 7rem;
   overflow-x: clip;
   background-color: var(--bg-main);
   color: var(--text-main);
@@ -154,7 +155,7 @@
 }
 
 .section-padding {
-  padding: 4.5rem 0;
+  padding: 0.5rem 0;
   border-bottom: 1px solid var(--border-subtle);
 }
 
@@ -633,7 +634,7 @@
 
 .skills-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   gap: 1.25rem;
 }
 
@@ -1224,30 +1225,6 @@
   margin-bottom: 1.25rem;
 }
 
-/* FOOTER */
-.footer {
-  border-top: 1px solid var(--border-subtle);
-  padding: 2rem 1.5rem;
-
-  .footer-container {
-    max-width: 1200px;
-    margin: 0 auto;
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: space-between;
-    gap: 1rem;
-    font-size: 0.88rem;
-    color: var(--text-dim);
-  }
-
-  .footer-tags {
-    span {
-      color: var(--text-muted);
-    }
-  }
-}
-
 /* MODALS SYSTEM */
 .modal-backdrop {
   position: fixed;
@@ -1488,7 +1465,7 @@
   }
 
   .section-padding {
-    padding: 3.25rem 0;
+    padding: 0.5rem 0;
   }
 
   .hero-title {
@@ -1552,7 +1529,7 @@
   }
 
   .section-padding {
-    padding: 2.75rem 0;
+    padding: 0.5rem 0;
   }
 
   .section-title {
@@ -1649,15 +1626,6 @@
 
     .info-val {
       overflow-wrap: anywhere;
-    }
-  }
-
-  .footer {
-    padding: 1.5rem 1rem;
-
-    .footer-container {
-      flex-direction: column;
-      text-align: center;
     }
   }
 
