@@ -54,7 +54,7 @@ export class ProjectsComponent {
       name: 'Responsive WordPress Website',
       type: 'Website development',
       description: 'A responsive WordPress website hosted on GoDaddy.',
-      contribution: 'Planned the site architecture and content layout, handled basic administration, and optimized the experience for mobile.',
+      contribution: 'Engaged with the client to understand requirements, developed the responsive WordPress website, and deployed it on GoDaddy.',
       technologies: ['WordPress', 'GoDaddy']
     }
   ];

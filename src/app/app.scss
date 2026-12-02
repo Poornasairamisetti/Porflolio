@@ -1,11 +1,14 @@
 /* Main Layout Container */
 .portfolio-container {
   min-height: 100vh;
-  padding-bottom: 7rem;
   overflow-x: clip;
   background-color: var(--bg-main);
   color: var(--text-main);
   transition: background-color var(--transition-normal), color var(--transition-normal);
+}
+
+.portfolio-container:not(:has(.hero-section)) {
+  padding-bottom: 7rem;
 }
 
 /* NAVBAR */
