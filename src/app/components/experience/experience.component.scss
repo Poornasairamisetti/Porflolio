@@ -1,1 +1,37 @@
-/* ExperienceComponent SCSS */
+.education-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: 1.5rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border-medium);
+  border-radius: 14px;
+  box-shadow: var(--shadow-sm);
+
+  h3 {
+    font-size: 1.05rem;
+    margin-bottom: 0.35rem;
+  }
+
+  p {
+    color: var(--text-muted);
+    font-size: 0.92rem;
+  }
+}
+
+.education-meta {
+  display: flex;
+  flex-shrink: 0;
+  gap: 0.75rem;
+  color: var(--primary-accent-dark);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+@media (max-width: 600px) {
+  .education-card {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

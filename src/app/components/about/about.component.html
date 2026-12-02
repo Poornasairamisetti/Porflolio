@@ -10,10 +10,21 @@
   </div>
 
   <div class="about-grid">
-    <!-- Left: Bio & Stat Cards -->
+    <figure class="about-profile-card">
+      <img
+        class="about-profile-photo"
+        src="assets/profile_images/poorna.png"
+        alt="Portrait of Ramisetti Poorna Sai"
+      />
+      <figcaption class="about-profile-caption">
+        <strong>Ramisetti Poorna Sai</strong>
+        <span>Senior Software Engineer · Hyderabad, India</span>
+      </figcaption>
+    </figure>
+
     <div class="about-bio-side">
       <p class="about-paragraph">
-        I am a Senior Software Engineer with 4+ years of experience in developing and maintaining web applications using Angular and .NET. I enjoy solving real-world problems, working with cross-functional teams, and building products that make a difference.
+        I’m a software engineer with 4+ years of experience building and supporting web applications. I work end to end: analysing requirements, researching solutions, shaping the user experience, developing applications, and staying involved through testing, debugging, and production support. I value clear client communication and practical solutions that meet real business needs.
       </p>
 
       <div class="stats-row">
@@ -36,22 +47,34 @@
         <div class="stat-card">
           <div class="stat-icon">🕒</div>
           <div class="stat-content">
-            <h4 class="stat-number">24/7</h4>
-            <p class="stat-label">Rotational Shifts</p>
+            <h4 class="stat-number">End to end</h4>
+            <p class="stat-label">From discovery to support</p>
           </div>
         </div>
       </div>
-    </div>
 
-    <!-- Right: Checklist of Capabilities -->
-    <div class="about-checklist-side">
-      <div class="checklist-card">
+      <div class="checklist-card mt-2">
         @for (item of checklistItems; track item) {
           <div class="check-item">
             <span class="check-mark">✓</span>
             <span class="check-text">{{ item }}</span>
           </div>
         }
+      </div>
+    </div>
+  </div>
+
+  <div class="about-video-card">
+    <div class="about-video-copy">
+      <span class="about-video-eyebrow">A personal introduction</span>
+      <h3>My work, in my own words</h3>
+      <p>A short introduction to my experience, the products I build, and how I work with teams and clients.</p>
+    </div>
+    <div class="about-video-placeholder" role="status">
+      <span class="about-video-play" aria-hidden="true">▶</span>
+      <div>
+        <strong>Video introduction coming soon</strong>
+        <!-- <span>Add your clip as <code>public/assets/poorna-intro.mp4</code> to place it here.</span> -->
       </div>
     </div>
   </div>

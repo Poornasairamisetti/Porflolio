@@ -10,6 +10,13 @@ export interface ExperienceItem {
   highlights: string[];
 }
 
+export interface EducationItem {
+  qualification: string;
+  institution: string;
+  year: string;
+  result: string;
+}
+
 @Component({
   selector: 'app-experience',
   standalone: true,
@@ -21,64 +28,71 @@ export class ExperienceComponent {
   readonly experiences: ExperienceItem[] = [
     {
       role: 'Senior Software Engineer',
-      period: 'Apr 2026 – Present',
-      company: 'SNAD Developers',
+      period: 'Apr 2026 – Nov 2026',
+      company: 'SNAD Developers Private Limited',
       location: 'Hyderabad, India',
-      status: 'Current Role',
+      status: 'Full-time',
       highlights: [
-        'Lead architectural design and development of enterprise HR & workflow platforms using Angular 18+ and .NET Core.',
-        'Optimize API endpoints & SQL queries, reducing application response latency by 35%.',
-        'Mentor junior developers, conduct code reviews, and drive agile CI/CD pipelines on Azure.'
+        'Analysed requirements and collaborated across teams to deliver HR and recruitment workflows.',
+        'Built reusable Angular components and integrated REST APIs, validations, and role-based access.',
+        'Debugged issues across Development, QA, UAT, and Production; supported CI/CD and deployments.',
+        'Improved application performance and supported reliable releases.'
       ]
     },
     {
       role: 'Software Engineer',
       period: 'Aug 2025 – Apr 2026',
-      company: 'SNAD Developers',
+      company: 'SNAD Developers Private Limited',
       location: 'Hyderabad, India',
       status: 'Full-time',
       highlights: [
-        'Engineered dynamic Angular micro-frontends with PrimeNG, RxJS, and Storyblok CMS integration.',
-        'Built secure RESTful APIs in C# .NET with role-based authorization (RBAC) & OAuth2/JWT authentication.',
-        'Implemented database schemas, migrations, and index optimizations across PostgreSQL & SQL Server.'
+        'Developed product features and resolved support tickets across Angular, HTML, MySQL, and .NET.',
+        'Worked with clients and teammates to clarify needs, deliver changes, and debug reported issues.'
       ]
     },
     {
       role: 'Junior Software Engineer',
       period: 'Nov 2023 – Aug 2025',
-      company: 'SNAD Developers',
+      company: 'SNAD Developers Private Limited',
       location: 'Hyderabad, India',
       status: 'Full-time',
       highlights: [
-        'Developed CRUD modules for employee onboarding, leave tracking, and document management.',
-        'Integrated third-party REST services, Postman API testing, and backend error handling.',
-        'Participated in daily standups, sprint planning, and GitHub pull request workflows.'
+        'Contributed to application development, performance improvements, and code quality.',
+        'Resume-reported outcomes: 15% performance improvement, 20% shorter development cycles, and 25% higher code quality and reliability.'
       ]
     },
     {
-      role: 'Intern / Trainee',
-      period: 'Jul 2022 – Sep 2022',
-      company: 'SNAD Developers',
+      role: 'Software Engineer Trainee',
+      period: 'Jul 2022 – Nov 2023',
+      company: 'SNAD Developers Private Limited',
       location: 'Hyderabad, India',
-      status: 'Internship',
+      status: 'Trainee',
       highlights: [
-        'Gained hands-on proficiency in Angular UI fundamentals, C# programming, and relational database concepts.',
-        'Built internal utility tools and prototype web pages for HR workflow automation.'
+        'Built software engineering foundations through application development and debugging.',
+        'Resume-reported outcomes: 15% performance improvement, 20% faster delivery timelines, and 30% fewer bugs.'
       ]
     }
   ];
 
+  readonly education: EducationItem = {
+    qualification: 'B.Tech / B.E. in Electronics and Communication Engineering',
+    institution: 'Lingaya’s Institute of Management and Technology, Vijayawada',
+    year: '2022',
+    result: '7/10'
+  };
+
   readonly workflowSteps = [
-    { step: '01', title: 'Angular', subtitle: '(Frontend)', icon: 'A', class: 'angular' },
-    { step: '02', title: 'REST APIs', subtitle: '(Middleware)', icon: '☁️', class: 'api' },
-    { step: '03', title: '.NET', subtitle: '(Backend)', icon: '.NET', class: 'dotnet' },
-    { step: '04', title: 'Database', subtitle: '(Storage)', icon: '🗄️', class: 'db' }
+    { step: '01', title: 'Discover', subtitle: 'Analyse the need', icon: '01', class: 'angular' },
+    { step: '02', title: 'Research', subtitle: 'Explore options', icon: '02', class: 'api' },
+    { step: '03', title: 'Design & build', subtitle: 'Create the solution', icon: '03', class: 'dotnet' },
+    { step: '04', title: 'Validate', subtitle: 'Test and debug', icon: '04', class: 'db' },
+    { step: '05', title: 'Support', subtitle: 'Improve over time', icon: '05', class: 'api' }
   ];
 
   readonly workflowPillars = [
-    { title: 'Business Logic', icon: '💼' },
-    { title: 'Security & Auth', icon: '🛡️' },
-    { title: 'Scalable Architecture', icon: '⚡' },
-    { title: 'Enterprise HR Solutions', icon: '🏢' }
+    { title: 'Requirement ownership', icon: '⌕' },
+    { title: 'Usable, thoughtful design', icon: '✳' },
+    { title: 'Full-stack delivery', icon: '⚡' },
+    { title: 'Production support', icon: '↻' }
   ];
 }

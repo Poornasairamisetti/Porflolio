@@ -20,7 +20,7 @@
         <div class="info-icon">✉️</div>
         <div class="info-details">
           <span class="info-label">Email</span>
-          <span class="info-val">poornasairamisetti@gmail.com</span>
+          <span class="info-val">ramisetti.poornasai@gmail.com</span>
           @if (emailCopied()) {
             <span class="copied-badge">Copied to clipboard!</span>
           }
@@ -35,32 +35,32 @@
         </div>
       </div>
 
-      <a href="https://linkedin.com/in/poorna-sai-ramisetti" target="_blank" class="contact-info-item">
+      <a href="https://linkedin.com/in/ramisetti-poorna-sai-a3265a237" target="_blank" rel="noopener noreferrer" class="contact-info-item">
         <div class="info-icon">🔗</div>
         <div class="info-details">
           <span class="info-label">LinkedIn</span>
-          <span class="info-val">linkedin.com/in/poorna-sai-ramisetti</span>
+          <span class="info-val">linkedin.com/in/ramisetti-poorna-sai-a3265a237</span>
         </div>
       </a>
 
-      <a href="https://github.com/poorna-sai" target="_blank" class="contact-info-item">
+      <a href="https://github.com/Poornasairamisetti?tab=repositories" target="_blank" class="contact-info-item">
         <div class="info-icon">🐙</div>
         <div class="info-details">
           <span class="info-label">GitHub</span>
-          <span class="info-val">github.com/poorna-sai</span>
+          <span class="info-val">github.com/Poornasairamisetti</span>
         </div>
       </a>
 
-      <!-- Download Resume Button in Contact -->
       <div class="contact-resume-btn-wrapper">
-        <button class="btn btn-primary btn-full-width" (click)="openResumeModal()">
+        <a class="btn btn-primary btn-full-width" href="assets/Resume_Poornasai_Ramisetti_20261118.pdf" target="_blank" rel="noopener noreferrer">
           <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-            <polyline points="7 10 12 15 17 10"></polyline>
-            <line x1="12" y1="15" x2="12" y2="3"></line>
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+            <polyline points="14 2 14 8 20 8"></polyline>
+            <line x1="8" y1="13" x2="16" y2="13"></line>
+            <line x1="8" y1="17" x2="16" y2="17"></line>
           </svg>
-          Download Resume
-        </button>
+          Download My Resume
+        </a>
       </div>
     </div>
 
@@ -89,17 +89,11 @@
 
         @if (formSubmitted()) {
           <div class="form-success-alert">
-            ✨ Thank you! Your message has been sent successfully. Poorna Sai will respond shortly!
+            Your email app should open with your message. If it doesn’t, email ramisetti.poornasai@gmail.com directly.
           </div>
         }
 
-        <button type="submit" class="btn btn-primary btn-full-width" [disabled]="formLoading()">
-          @if (formLoading()) {
-            <span>Sending...</span>
-          } @else {
-            <span>Send Message</span>
-          }
-        </button>
+        <button type="submit" class="btn btn-primary btn-full-width">Send email</button>
       </form>
     </div>
   </div>

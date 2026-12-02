@@ -1,1 +1,131 @@
-/* AboutComponent SCSS */
+.about-profile-card {
+  align-self: start;
+  width: 100%;
+  max-width: 430px;
+  justify-self: center;
+  padding: 0.85rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border-medium);
+  border-radius: 18px;
+  box-shadow: var(--shadow-md);
+}
+
+.about-profile-photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: center 35%;
+  border-radius: 12px;
+}
+
+.about-profile-caption {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding: 0.85rem 0.35rem 0.2rem;
+
+  strong {
+    font-family: var(--font-serif);
+    font-size: 1.15rem;
+    font-weight: 400;
+  }
+
+  span {
+    color: var(--text-muted);
+    font-size: 0.85rem;
+  }
+}
+
+.about-bio-side {
+  display: flex;
+  flex-direction: column;
+}
+
+.about-video-card {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  align-items: center;
+  gap: 2rem;
+  margin-top: 2rem;
+  padding: 1.75rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border-medium);
+  border-radius: 18px;
+  box-shadow: var(--shadow-sm);
+}
+
+.about-video-eyebrow {
+  color: var(--primary-accent);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.about-video-copy h3 {
+  margin: 0.45rem 0 0.6rem;
+  font-family: var(--font-serif);
+  font-size: 1.6rem;
+  font-weight: 400;
+}
+
+.about-video-copy p {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.about-video-placeholder {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  min-height: 150px;
+  padding: 1.5rem;
+  background: var(--bg-card-secondary);
+  border: 1px dashed var(--border-accent);
+  border-radius: 14px;
+}
+
+.about-video-play {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  flex: 0 0 48px;
+  padding-left: 3px;
+  color: var(--bg-card);
+  background: var(--primary-accent);
+  border-radius: 50%;
+}
+
+.about-video-placeholder div {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.about-video-placeholder strong {
+  color: var(--text-main);
+  font-size: 0.95rem;
+}
+
+.about-video-placeholder span:not(.about-video-play) {
+  color: var(--text-muted);
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+
+.about-video-placeholder code {
+  color: var(--primary-accent-dark);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+}
+
+@media (max-width: 700px) {
+  .about-video-card {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+    padding: 1.25rem;
+  }
+}

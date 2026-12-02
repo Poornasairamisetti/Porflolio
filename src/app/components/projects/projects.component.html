@@ -9,7 +9,6 @@
     <h2 class="section-title">Featured Projects</h2>
   </div>
 
-  <!-- Main Featured Project Card (RightlyHR) -->
   <div class="project-showcase-card">
     <div class="project-content-left">
       <div class="project-branding">
@@ -21,7 +20,7 @@
       </div>
 
       <p class="project-description">
-        Developed a comprehensive HR platform to manage employee lifecycle, support workflows and policy management with role-based access and API integrations.
+        Contributed Angular HR modules and reusable components for employee self-service, onboarding, leave, timesheets, and approvals, with backend integration and role-based access.
       </p>
 
       <button class="btn btn-outline" (click)="openProjectModal()">
@@ -52,6 +51,30 @@
       </div>
     </div>
   </div>
+
+  <div class="project-list">
+    <h3 class="project-list-title">More selected projects</h3>
+    <div class="project-card-grid">
+      @for (project of additionalProjects; track project.name) {
+        <article class="project-summary-card">
+          <div class="project-summary-heading">
+            <span class="project-card-mark">{{ project.name.charAt(0) }}</span>
+            <div>
+              <h4 class="project-card-title">{{ project.name }}</h4>
+              <p class="project-card-type">{{ project.type }}</p>
+            </div>
+          </div>
+          <p class="project-card-description">{{ project.description }}</p>
+          <p class="project-card-contribution"><strong>Contribution:</strong> {{ project.contribution }}</p>
+          <ul class="project-tech-list" aria-label="Technologies and focus">
+            @for (technology of project.technologies; track technology) {
+              <li>{{ technology }}</li>
+            }
+          </ul>
+        </article>
+      }
+    </div>
+  </div>
 </section>
 
 <!-- PROJECT DETAILS MODAL -->
@@ -70,26 +93,26 @@
 
         <h4 class="modal-subtitle">Overview</h4>
         <p class="modal-desc-text">
-          RightlyHR is an enterprise-grade HR Management System engineered to simplify and streamline core HR operations for growing businesses. Built with Angular on the frontend and .NET Core REST microservices on the backend, it serves thousands of daily active users with real-time employee tracking, attendance logging, leave approvals, and role-based permissions.
+          RightlyHR is an HR platform with employee self-service, onboarding, leave, timesheets, and approval workflows. My work focused on reusable Angular components, REST API integration, validation, and role-based access.
         </p>
 
-        <h4 class="modal-subtitle">Core Architectural Modules</h4>
+        <h4 class="modal-subtitle">Key Areas</h4>
         <div class="modules-grid">
           <div class="module-box">
-            <h5>👥 Employee Lifecycle</h5>
-            <p>Automated onboarding, contract updates, department transfers, and offboarding workflows.</p>
+            <h5>Employee self-service</h5>
+            <p>Angular modules and reusable components for employee-facing HR workflows.</p>
           </div>
           <div class="module-box">
-            <h5>📅 Attendance & Leave</h5>
-            <p>Real-time clock-in tracking, leave balance accrual, multi-level manager approval hierarchy.</p>
+            <h5>Onboarding & requests</h5>
+            <p>Onboarding, leave, and timesheet experiences with approval workflows.</p>
           </div>
           <div class="module-box">
-            <h5>🔒 Role-Based Access (RBAC)</h5>
-            <p>Strict data segregation based on employee roles, department scopes, and JWT authorization.</p>
+            <h5>Access & validation</h5>
+            <p>Role-based access, form validation, and REST API integration.</p>
           </div>
           <div class="module-box">
-            <h5>📊 Analytics & Reports</h5>
-            <p>Interactive dashboard metrics, PDF/Excel attendance exports, and audit trail logs.</p>
+            <h5>Quality & support</h5>
+            <p>Resolved defects across QA, UAT, and Production with the delivery team.</p>
           </div>
         </div>
       </div>

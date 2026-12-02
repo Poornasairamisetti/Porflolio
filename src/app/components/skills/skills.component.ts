@@ -25,35 +25,51 @@ export class SkillsComponent {
       name: 'Frontend',
       icon: 'A',
       iconBgClass: 'badge-angular',
-      skills: ['Angular', 'TypeScript', 'JavaScript', 'HTML', 'CSS', 'PrimeNG', 'ng-bootstrap', 'RxJS', 'Storyblok']
+      skills: ['Angular', 'TypeScript', 'JavaScript', 'HTML5', 'CSS3', 'Bootstrap', 'RxJS', 'React.js']
     },
     {
       id: 'backend',
       name: 'Backend',
       icon: '.NET',
       iconBgClass: 'badge-dotnet',
-      skills: ['C#', '.NET', 'ASP.NET Core', 'REST APIs', 'Owin']
+      skills: ['C#', '.NET Core', 'RESTful APIs', 'Java', 'Spring Boot', 'Node.js']
     },
     {
       id: 'database',
       name: 'Database',
       icon: 'DB',
       iconBgClass: 'badge-db',
-      skills: ['PostgreSQL', 'MySQL', 'SQL Server']
+      skills: ['PostgreSQL', 'MySQL']
     },
     {
       id: 'devops',
       name: 'Tools & DevOps',
       icon: '🛠️',
       iconBgClass: 'badge-devops',
-      skills: ['Git', 'GitHub', 'Postman', 'Azure', 'CI/CD', 'Jira', 'Agile']
+      skills: ['Git', 'Postman', 'CI/CD']
     },
     {
       id: 'other',
       name: 'Other',
       icon: '📂',
       iconBgClass: 'badge-other',
-      skills: ['WPF', 'PowerShell', 'Python', 'WordPress', 'GoDaddy']
+      skills: ['WordPress', 'GoDaddy']
+    },
+    {
+      id: 'delivery',
+      name: 'Product & Delivery',
+      icon: '↗',
+      iconBgClass: 'badge-other',
+      skills: [
+        'Requirements analysis',
+        'Technical research',
+        'UX/UI design',
+        'Client engagement',
+        'Application development',
+        'Web development',
+        'Debugging',
+        'Support ticket handling'
+      ]
     }
   ];
 

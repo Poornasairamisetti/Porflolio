@@ -10,11 +10,11 @@ import { CommonModule } from '@angular/common';
 })
 export class AboutComponent {
   readonly checklistItems: string[] = [
-    'Angular + .NET full-stack development',
-    'API integration & CRUD operations',
-    'Database design & relationships',
-    'Client requirement flow design',
-    'Employee onboarding & offboarding',
-    'Enterprise HR application experience'
+    'Requirements analysis and workflow discovery',
+    'Technical research and solution evaluation',
+    'Website and application experience design',
+    'Angular, .NET and API development',
+    'Client engagement and clear delivery updates',
+    'Support tickets, debugging and ongoing improvements'
   ];
 }

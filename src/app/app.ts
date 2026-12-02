@@ -1,4 +1,4 @@
-import { Component, signal, OnInit } from '@angular/core';
+import { Component, signal } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { RouterOutlet } from '@angular/router';
 import { HeaderComponent } from './components/header/header.component';
@@ -10,26 +10,8 @@ import { HeaderComponent } from './components/header/header.component';
   templateUrl: './app.html',
   styleUrl: './app.scss'
 })
-export class App implements OnInit {
-  protected readonly isDarkMode = signal<boolean>(true);
+export class App {
   protected readonly isResumeModalOpen = signal<boolean>(false);
-
-  ngOnInit() {
-    this.updateBodyTheme();
-  }
-
-  toggleTheme() {
-    this.isDarkMode.set(!this.isDarkMode());
-    this.updateBodyTheme();
-  }
-
-  private updateBodyTheme() {
-    if (this.isDarkMode()) {
-      document.body.classList.remove('light-theme');
-    } else {
-      document.body.classList.add('light-theme');
-    }
-  }
 
   openResumeModal() {
     this.isResumeModalOpen.set(true);

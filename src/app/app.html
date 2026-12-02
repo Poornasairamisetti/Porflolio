@@ -1,8 +1,8 @@
 <!-- Main Portfolio Layout -->
-<div class="portfolio-container" [class.light-mode]="!isDarkMode()">
+<div class="portfolio-container">
   
   <!-- Shared Header Component -->
-  <app-header [isDarkMode]="isDarkMode()" (toggleTheme)="toggleTheme()"></app-header>
+  <app-header></app-header>
 
   <!-- Router Outlet for Dynamic Page Components -->
   <main class="main-content">
@@ -11,10 +11,12 @@
 
   <!-- FOOTER -->
   <footer class="footer">
-    <div class="footer-container">
-      <p class="copyright-text">© 2025 Poorna Sai Ramisetti. All rights reserved.</p>
-      <div class="footer-tags">
-        <span>Angular</span> • <span>.NET</span> • <span>PostgreSQL</span> • <span>Azure</span> • <span>Build</span> • <span>Learn</span> • <span>Grow</span>
+    <div class="d-flex justify-content-between align-items-center flex-wrap footer-container">
+      <div>
+      <p class="copyright-text">© 2026 Ramisetti Poorna Sai. All rights reserved.</p>
+      </div>
+      <div class="d-flex align-items-center gap-3 footer-tags">
+        <span>Angular</span> • <span>.NET Core</span> • <span>PostgreSQL</span> • <span>MySQL</span> • <span>CI/CD</span> • <span>Build</span> • <span>Learn</span>
       </div>
     </div>
   </footer>
@@ -24,31 +26,32 @@
     <div class="modal-backdrop fade-in" (click)="closeResumeModal()">
       <div class="modal-dialog resume-modal" (click)="$event.stopPropagation()">
         <div class="modal-header">
-          <h3 class="modal-title">📄 Poorna Sai Ramisetti - Resume</h3>
+          <h3 class="modal-title">📄 Ramisetti Poorna Sai - Resume Highlights</h3>
           <button class="modal-close-btn" (click)="closeResumeModal()">&times;</button>
         </div>
 
         <div class="modal-body resume-body">
           <div class="resume-header-summary">
-            <h2>Poorna Sai Ramisetti</h2>
-            <p class="resume-subtitle">Senior Software Engineer | Angular & .NET Full-Stack Developer</p>
-            <p class="resume-meta">📍 Hyderabad, India | ✉️ poornasairamisetti@gmail.com | 💼 4+ Years Experience</p>
+            <h2>Ramisetti Poorna Sai</h2>
+            <p class="resume-subtitle">Senior Software Engineer / Product Engineer</p>
+            <p class="resume-meta">Hyderabad, India | ramisetti.poornasai@gmail.com | 4 years 4 months experience</p>
           </div>
 
           <hr class="modal-divider" />
 
           <div class="resume-section-block">
             <h4>Professional Summary</h4>
-            <p>Results-driven Senior Software Engineer with over 4 years of hands-on experience designing, developing, and deploying scalable web applications using Angular 18+, C# .NET Core, RESTful APIs, and Relational Databases (PostgreSQL, SQL Server). Adept at client requirement flow design, enterprise HR system development, and agile CI/CD automation.</p>
+            <p>Software engineer with 4 years and 4 months of experience across requirements analysis, technical research, web and application development, client collaboration, debugging, and production support.</p>
           </div>
 
           <div class="resume-section-block">
             <h4>Core Technical Competencies</h4>
             <ul class="resume-skills-grid">
-              <li><strong>Frontend:</strong> Angular, TypeScript, JavaScript, HTML5, CSS3, PrimeNG, ng-bootstrap, RxJS, Storyblok</li>
-              <li><strong>Backend:</strong> C#, .NET Core, ASP.NET Core, REST APIs, Owin</li>
-              <li><strong>Databases:</strong> PostgreSQL, MySQL, SQL Server</li>
-              <li><strong>DevOps & Tools:</strong> Git, GitHub, Postman, Azure, CI/CD, Jira, Agile</li>
+              <li><strong>Frontend:</strong> Angular, TypeScript, JavaScript, HTML5, CSS3, Bootstrap, RxJS, React.js</li>
+              <li><strong>Backend:</strong> C#, .NET Core, RESTful APIs, Java, Spring Boot, Node.js</li>
+              <li><strong>Data:</strong> PostgreSQL, MySQL</li>
+              <li><strong>Tools:</strong> Git, Postman, CI/CD</li>
+              <li><strong>Delivery:</strong> Requirements analysis, technical research, client engagement, debugging, support tickets</li>
             </ul>
           </div>
 
@@ -56,31 +59,56 @@
             <h4>Work Experience</h4>
             <div class="resume-exp-item">
               <div class="exp-title-row">
-                <strong>Senior Software Engineer — SNAD Developers</strong>
-                <span>Apr 2026 – Present</span>
+                <strong>Senior Software Engineer — SNAD Developers Private Limited</strong>
+                <span>Apr 2026 – Nov 2026</span>
               </div>
               <ul>
-                <li>Led architecture design for enterprise HR platforms with role-based access control.</li>
-                <li>Boosted database query & API performance by 35%.</li>
+                <li>Analysed requirements and delivered Angular HR and recruitment workflows with reusable components, REST APIs, validation, and role-based access.</li>
+                <li>Debugged across Dev, QA, UAT, and Production and supported CI/CD deployments.</li>
               </ul>
             </div>
             <div class="resume-exp-item">
               <div class="exp-title-row">
-                <strong>Software Engineer — SNAD Developers</strong>
+                <strong>Software Engineer — SNAD Developers Private Limited</strong>
                 <span>Aug 2025 – Apr 2026</span>
               </div>
               <ul>
-                <li>Developed modular Angular UI components integrated with Storyblok CMS & PrimeNG.</li>
-                <li>Built RESTful microservices with OAuth2 JWT security.</li>
+                <li>Developed product features and resolved support tickets using Angular, HTML, MySQL, and .NET.</li>
               </ul>
             </div>
+            <div class="resume-exp-item">
+              <div class="exp-title-row">
+                <strong>Junior Software Engineer — SNAD Developers Private Limited</strong>
+                <span>Nov 2023 – Aug 2025</span>
+              </div>
+              <ul>
+                <li>Resume-reported outcomes: 15% performance improvement, 20% shorter development cycles, and 25% higher code quality and reliability.</li>
+              </ul>
+            </div>
+            <div class="resume-exp-item">
+              <div class="exp-title-row">
+                <strong>Software Engineer Trainee — SNAD Developers Private Limited</strong>
+                <span>Jul 2022 – Nov 2023</span>
+              </div>
+              <ul>
+                <li>Resume-reported outcomes: 15% performance improvement, 20% faster delivery timelines, and 30% fewer bugs.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="resume-section-block">
+            <h4>Education</h4>
+            <p>B.Tech / B.E. in Electronics and Communication Engineering, Lingaya’s Institute of Management and Technology, Vijayawada (2022) · Grade: 7/10</p>
           </div>
         </div>
 
         <div class="modal-footer">
           <button class="btn btn-secondary" (click)="closeResumeModal()">Close</button>
-          <a class="btn btn-primary" href="assets/rightlyhr_dashboard.jpg" download="Poorna_Sai_Ramisetti_Resume.pdf">
-            Download PDF Resume
+          <a class="btn btn-secondary" href="assets/Resume_Poornasai_Ramisetti_20261118.pdf" target="_blank" rel="noopener noreferrer">
+            View full resume
+          </a>
+          <a class="btn btn-primary" href="mailto:ramisetti.poornasai@gmail.com?subject=Portfolio%20enquiry">
+            Contact Poorna Sai
           </a>
         </div>
       </div>
